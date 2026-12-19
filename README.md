@@ -41,18 +41,20 @@ Here are some ideas to get you started:
 ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=flat&logo=r&logoColor=white)
 ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=flat&logo=haskell&logoColor=white)
 
--->
-## Hi! I'm Ryan Li
-
-cs + co @ uwaterloo 
-
-[website](https://ryan-li.ca/) • [linkedIn](https://www.linkedin.com/in/ryan-li-0bab58363/) • rr2li@uwaterloo.ca 
-
 ![Python](https://img.shields.io/badge/python-%234B8BBE.svg?style=flat&logo=python&logoColor=white)
 ![C/C++](https://img.shields.io/badge/c%2Fc%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=flat&logo=typescript&logoColor=white)
 ![Rust](https://img.shields.io/badge/rust-%23A05C3B.svg?style=flat&logo=rust&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%235382A1.svg?style=flat&logo=coffeescript&logoColor=white)
 
+
+-->
+## Hi! I'm Ryan Li
+
+cs + co @ uwaterloo 
+
+interested in agents, inference systems, formal methods, and combinatorics
+
+[website](https://ryan-li.ca/) • [linkedIn](https://www.linkedin.com/in/ryan-li-0bab58363/) • rr2li@uwaterloo.ca 
 
 
